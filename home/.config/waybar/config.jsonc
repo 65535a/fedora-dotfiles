@@ -115,7 +115,7 @@
     },
 
     "tray": {
-        "spacing": 10
+        "spacing": 15
     },
 
     "custom/power": {
@@ -126,6 +126,7 @@
     
     "idle_inhibitor": {
         "format": "{icon}",
+        "tooltip": "Prevent sleep",
         "format-icons": { "activated": "󰒳", "deactivated": "󰒲" },
     },
 

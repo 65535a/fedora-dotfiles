@@ -42,11 +42,10 @@ bindsym Mod1+XF86MonBrightnessDown exec brightnessctl -d kbd_backlight set 10%- 
 bindsym Mod1+XF86MonBrightnessUp exec brightnessctl -d kbd_backlight set +10% && brightnessctl -d kbd_backlight -m -P get > $SWAYSOCK.wob
 
 ### ---------------------------------------------------------------------
-### Graphical environment fix (Not working yet)
+### Set Graphical Environment
 ### ---------------------------------------------------------------------
 
-exec dbus-update-activation-environment --systemd --all
-exec systemctl --user start graphical-session.target
+exec_always dbus-update-activation-environment --systemd WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP XDG_SESSION_TYPE && systemctl --user start sway-session.target
 
 ### ---------------------------------------------------------------------
 ### Notifications
@@ -292,8 +291,8 @@ bindsym $mod+Shift+v exec cliphist list | fuzzel --dmenu | cliphist decode | wl-
 ### ---------------------------------------------------------------------
 
 #exec eww daemon && sleep 4 && eww open stats-widget; eww open processes-widget
-exec $HOME/.config/waybar/scripts/toggle-widgets.sh stats-widget 8
-exec $HOME/.config/waybar/scripts/toggle-widgets.sh journal-widget 9
+#exec $HOME/.config/waybar/scripts/toggle-widgets.sh stats-widget 8
+#exec $HOME/.config/waybar/scripts/toggle-widgets.sh journal-widget 9
 
 ### ---------------------------------------------------------------------
 ### Login items
