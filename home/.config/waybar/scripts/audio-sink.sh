@@ -10,8 +10,15 @@ default_id() {
 
 case "$1" in
   status)
-    desc=$(wpctl inspect @DEFAULT_AUDIO_SINK@ | sed -n 's/.*node.description = "\(.*\)"/\1/p' | head -1)
-    if echo "$desc" | grep -qiE "scarlett|focusrite|usb"; then alt=usb; else alt=internal; fi
+    info=$(wpctl inspect @DEFAULT_AUDIO_SINK@)
+    desc=$(echo "$info" | sed -n 's/.*node.description = "\(.*\)"/\1/p' | head -1)
+    if echo "$info" | grep -qiE 'bluez_output|api.bluez5'; then
+      alt=bluetooth
+    elif echo "$desc" | grep -qiE "scarlett|focusrite|usb"; then
+      alt=usb
+    else
+      alt=internal
+    fi
     jq -nc --arg a "$alt" --arg t "Output: $desc" '{alt:$a, tooltip:$t, class:$a}' ;;
   next)
     mapfile -t ids < <(sinks | cut -f1)

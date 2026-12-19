@@ -27,7 +27,7 @@
 
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["custom/cpugov", "idle_inhibitor", "mpris", "custom/eww-journal", "custom/eww-stats", "group/system", "tray","custom/mullvad"],
-    "modules-right": ["bluetooth", "network", "custom/audio-sink", "pulseaudio", "battery", "clock", "privacy", "custom/updates", "custom/power"],
+    "modules-right": ["bluetooth", "network", "pulseaudio", "custom/audio-sink", "battery", "clock", "privacy", "custom/updates", "custom/power"],
 
     "sway/window": {
         "format": "{title}",
@@ -168,8 +168,8 @@
     "custom/audio-sink": {
         "exec": "/home/aku/.config/waybar/scripts/audio-sink.sh status",
         "return-type": "json",
-        "format": "{icon}",
-        "format-icons": { "usb": "", "internal": "󰓃" },
+        "format": "-> {icon}",
+        "format-icons": { "usb": "", "internal": "󰓃", "bluetooth": "󰂯" },
         "interval": 5,
         "signal": 11,
         "on-click": "/home/aku/.config/waybar/scripts/audio-sink.sh next",

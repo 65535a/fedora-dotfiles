@@ -36,8 +36,13 @@ window#waybar {
     border: 1px solid #2f343a;
 }
 
-#network, #pulseaudio, #memory, #cpu, #disk, #temperature, #battery, #mpris, #custom-system-drawer, #tray, #bluetooth, #custom-updates, #privacy, #idle_inhibitor, #custom-eww-journal, #custom-eww-stats, #custom-cpugov, #custom-mullvad, #custom-audio-sink {
+#network, #pulseaudio, #memory, #cpu, #disk, #temperature, #battery, #mpris, #custom-system-drawer, #tray, #bluetooth, #custom-updates, #privacy, #idle_inhibitor, #custom-eww-journal, #custom-eww-stats, #custom-cpugov, #custom-mullvad {
     padding: 0 10px;
+    color: #777777;
+}
+
+#custom-audio-sink {
+    padding-right: 10px;
     color: #777777;
 }
 
@@ -52,7 +57,7 @@ window#waybar {
 }
 
 /* i3blocks-style separators between modules */
-#network, #pulseaudio, #memory, #disk, #cpu, #temperature, #battery, #clock, #custom-power, #privacy, #custom-updates, #custom-audio-sink {
+#network, #pulseaudio, #memory, #disk, #cpu, #temperature, #battery, #clock, #custom-power, #privacy, #custom-updates {
     border-left: 1px solid #333333;
 }
 
