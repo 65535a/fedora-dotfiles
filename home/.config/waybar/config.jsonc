@@ -172,7 +172,6 @@
         "format-icons": { "usb": "", "internal": "󰓃", "bluetooth": "󰂯" },
         "interval": 5,
         "signal": 11,
-        "on-click": "/home/aku/.config/waybar/scripts/audio-sink.sh next",
-        "on-click-right": "/home/aku/.config/waybar/scripts/audio-sink.sh menu"
+        "on-click": "/home/aku/.config/waybar/scripts/audio-sink.sh menu"
     }
 }

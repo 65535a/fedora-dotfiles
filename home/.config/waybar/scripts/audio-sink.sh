@@ -20,15 +20,6 @@ case "$1" in
       alt=internal
     fi
     jq -nc --arg a "$alt" --arg t "Output: $desc" '{alt:$a, tooltip:$t, class:$a}' ;;
-  next)
-    mapfile -t ids < <(sinks | cut -f1)
-    cur=$(default_id)
-    next=${ids[0]}
-    for i in "${!ids[@]}"; do
-      [ "${ids[$i]}" = "$cur" ] && next=${ids[$(( (i+1) % ${#ids[@]} ))]}
-    done
-    wpctl set-default "$next"
-    pkill -RTMIN+11 waybar ;;
   menu)
     choice=$(sinks | cut -f2 | fuzzel --dmenu --prompt "Output: ")
     [ -z "$choice" ] && exit 0
