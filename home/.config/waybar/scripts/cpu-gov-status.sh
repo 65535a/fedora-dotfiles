@@ -21,5 +21,5 @@ fi
 if [ "$gov" = "performance" ]; then
     printf '{"text":"󰙽","tooltip":"CPU governor: performance\\n%s\\nClick to switch back","class":"performance"}\n' "$buf"
 else
-    printf '{"text":"󰚘","tooltip":"CPU governor: %s\\n%s\\nClick for performance mode","class":"normal"}\n' "$gov" "$gov" "$buf"
+    printf '{"text":"󰚘","tooltip":"CPU governor: %s\\n%s\\nClick for performance mode","class":"normal"}\n' "$gov" "$buf"
 fi

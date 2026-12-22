@@ -24,4 +24,4 @@ else
 fi
 
 # Tell Waybar to refresh the button right away
-pkill -RTMIN+8 waybar
+pkill -RTMIN+10 waybar

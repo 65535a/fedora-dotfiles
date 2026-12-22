@@ -99,7 +99,7 @@
 
     "temperature": {
         "interval": 5,
-        "hwmon-path": "/sys/class/hwmon/hwmonX/tempY_input",
+        "hwmon-path": "/sys/class/hwmon/hwmon0/temp1_input",
         "format": "{temperatureC} 󰔄"
     },
 
@@ -153,7 +153,7 @@
         "exec": "~/.config/waybar/scripts/cpu-gov-status.sh",
         "return-type": "json",
         "interval": 10,
-        "signal": 8,
+        "signal": 10,
         "on-click": "~/.config/waybar/scripts/perf-mode.sh"
     },
 
@@ -162,7 +162,7 @@
         "exec": "/home/aku/.config/waybar/scripts/mullvad.sh",
         "return-type": "json",
         "interval": 5,
-        "on-click": "mullvad-vpn"
+        "on-click": "gtk-launch mullvad-vpn"
     },
 
     "custom/audio-sink": {
