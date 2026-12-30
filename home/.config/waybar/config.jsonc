@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "position": "bottom",
+    "position": "top",
     "height": 24,
     "font": "Inconsolata 10",
 
@@ -27,7 +27,7 @@
 
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["custom/cpugov", "idle_inhibitor", "mpris", "custom/eww-journal", "custom/eww-stats", "group/system", "tray","custom/mullvad"],
-    "modules-right": ["bluetooth", "network", "pulseaudio", "custom/audio-sink", "battery", "clock", "privacy", "custom/updates", "custom/power"],
+    "modules-right": ["network", "bluetooth", "pulseaudio", "custom/audio-sink", "battery", "clock", "privacy", "custom/updates", "custom/power"],
 
     "sway/window": {
         "format": "{title}",
@@ -44,6 +44,7 @@
     "bluetooth": {
         "format": "󰂯 {status}",
         "format-connected": "󰂯 {device_alias}",
+        "format-disabled": "󰂲",
         "on-click": "blueman-manager"
     },
 
@@ -111,7 +112,8 @@
 
     "clock": {
         "interval": 5,
-        "format": "{:%a %d %b  %H:%M}"
+        //"format": "{:%a %d %b  %H:%M}"
+        "format": "{:%d-%m-%y  %H:%M}"
     },
 
     "tray": {

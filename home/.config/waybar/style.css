@@ -57,7 +57,7 @@ window#waybar {
 }
 
 /* i3blocks-style separators between modules */
-#network, #pulseaudio, #memory, #disk, #cpu, #temperature, #battery, #clock, #custom-power, #privacy, #custom-updates {
+#network, #bluetooth, #pulseaudio, #memory, #disk, #cpu, #temperature, #battery, #clock, #custom-power, #privacy, #custom-updates {
     border-left: 1px solid #333333;
 }
 
